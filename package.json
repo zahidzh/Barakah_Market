@@ -1,0 +1,10 @@
+barakah-wholesale/
+  package.json
+  next.config.mjs
+  .gitignore
+  app/
+    layout.js
+    page.js
+    api/
+      order/
+        route.js
